@@ -9,12 +9,17 @@ using namespace std;
 
 int main()
 {
-    double gallons = 15.0;
-    double miles = 375.0;
+    double gallons, miles;
+
+    cout << "Please enter the amount of gallons of gasoline your car can hold: ";
+        cin >> gallons; //double gallons = 15.0;
+    cout << "Please enter the amount of miles your vehicle can travel before refueling: "; 
+        cin >> miles; //double miles = 375.0;
+    
 
 	double MPG = miles / gallons;
 
-	cout << "the car gets: " << MPG << "miles per gallon" << endl;
+	cout << "the car gets: " << MPG << " miles per gallon" << endl;
     
 }
 
